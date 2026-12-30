@@ -1,0 +1,6 @@
+{
+  "name": "TelloAero — Estación IA para Dron DJI Tello",
+  "description": "Estación de control remoto, telemetría en tiempo real, reconocimiento facial y navegación autónoma con IA para drones DJI Ryze Tello y Tello EDU.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
